@@ -1,0 +1,17 @@
+name,state,type,labelsOrTypes,properties
+bdmm_clean_club_key,ONLINE,RANGE,['ClubClean'],['club_key']
+bdmm_clean_country_name,ONLINE,RANGE,['CountryClean'],['name']
+bdmm_clean_player_key,ONLINE,RANGE,['PlayerClean'],['player_key']
+bdmm_clean_transfer_fee_composite,ONLINE,RANGE,['TransferClean'],"['fee_status', 'fee_currency', 'fee_amount']"
+bdmm_clean_transfer_id,ONLINE,RANGE,['TransferClean'],['transfer_id']
+bdmm_clean_transfer_raw_player,ONLINE,RANGE,['TransferClean'],['raw_player_id']
+bdmm_clean_transfer_season,ONLINE,RANGE,['TransferClean'],['raw_season']
+bdmm_clean_transfer_utc_date,ONLINE,RANGE,['TransferClean'],['date_utc']
+bdmm_market_valuation_id,ONLINE,RANGE,['MarketValuation'],['valuation_id']
+bdmm_market_valuation_player_date,ONLINE,RANGE,['MarketValuation'],"['player_key', 'valuation_date']"
+club_id_unique,ONLINE,RANGE,['Club'],['id']
+country_name_unique,ONLINE,RANGE,['Country'],['name']
+index_1b9dcc97,ONLINE,LOOKUP,,
+index_460996c0,ONLINE,LOOKUP,,
+player_id_unique,ONLINE,RANGE,['Player'],['id']
+transfer_id_unique,ONLINE,RANGE,['Transfer'],['id']

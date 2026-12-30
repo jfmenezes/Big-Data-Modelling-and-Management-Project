@@ -1,0 +1,9 @@
+# Direct dependencies for the Python 3.14 environment
+neo4j==6.4.1
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.18.0
+matplotlib==3.11.0
+jupyterlab==4.5.9
+ipykernel==6.31.0
+nbformat==5.10.4

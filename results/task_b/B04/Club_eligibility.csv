@@ -1,0 +1,252 @@
+club,team,purchases,original_exits,verified_exits,inferred_exits,original_paths,youth_paths,expanded_paths,before,after,broad,reason,reserve_required,previous_rank,expanded_rank,asset_score,trade_score,academy_score,Balanced
+club:58,Anderlecht,24.0,7.0,8.0,8.0,34.0,34.0,34.0,True,True,True,Already qualified,False,1.0,1.0,70.0,91.19402985074626,97.01492537313433,85.23134328358209
+club:714,Espanyol,13.0,4.0,4.0,4.0,0.0,0.0,7.0,False,True,True,Academy only,True,,2.0,50.298507462686565,95.97014925373134,82.08955223880598,76.51492537313433
+club:162,Monaco,44.0,8.0,11.0,11.0,9.0,9.0,16.0,True,True,True,Already qualified,False,2.0,3.0,81.49253731343283,57.91044776119403,98.50746268656717,76.31343283582089
+club:200,FC Utrecht,10.0,3.0,3.0,3.0,18.0,18.0,18.0,True,True,True,Already qualified,False,4.0,4.0,39.701492537313435,91.04477611940298,86.56716417910447,71.95522388059702
+club:1184,Genk,25.0,6.0,6.0,6.0,9.0,9.0,9.0,True,True,True,Already qualified,False,3.0,5.0,46.11940298507463,93.43283582089552,73.13432835820896,71.79850746268657
+club:170,Rapid Wien,13.0,4.0,4.0,4.0,18.0,18.0,19.0,True,True,True,Already qualified,False,5.0,6.0,38.656716417910445,95.37313432835822,71.64179104477611,69.58955223880596
+club:306,SC Heerenveen,14.0,2.0,3.0,4.0,22.0,22.0,22.0,False,True,True,Loans only,False,,7.0,38.059701492537314,77.61194029850748,92.53731343283582,67.5
+club:13,Atlético Madrid,40.0,5.0,10.0,10.0,16.0,16.0,16.0,True,True,True,Already qualified,False,12.0,8.0,74.17910447761194,62.08955223880597,65.67164179104478,67.21641791044777
+club:244,Olympique de Marseille,28.0,8.0,8.0,8.0,8.0,8.0,8.0,True,True,True,Already qualified,False,6.0,9.0,43.43283582089552,72.83582089552239,88.05970149253731,66.35074626865672
+club:190,København,25.0,2.0,5.0,5.0,9.0,9.0,9.0,False,True,True,Loans only,False,,10.0,41.19402985074627,64.17910447761194,100.0,65.08955223880596
+club:1158,Lorient,24.0,6.0,7.0,7.0,0.0,0.0,6.0,False,True,True,Academy only,True,,11.0,25.82089552238806,84.62686567164178,83.5820895522388,63.78358208955224
+club:12,Roma,53.0,16.0,19.0,19.0,13.0,25.0,41.0,True,True,True,Already qualified,False,9.0,12.0,67.01492537313433,80.59701492537313,25.37313432835821,62.037313432835816
+club:46,Inter,37.0,7.0,9.0,9.0,0.0,89.0,89.0,False,True,True,Academy only,False,,13.0,73.28358208955223,58.507462686567166,50.74626865671642,61.73880597014925
+club:294,Benfica,49.0,9.0,13.0,13.0,19.0,19.0,22.0,True,True,True,Already qualified,False,18.0,14.0,79.40298507462687,47.46268656716418,58.2089552238806,61.32835820895522
+club:683,Olympiakos Piraeus,41.0,5.0,6.0,7.0,24.0,24.0,24.0,True,True,True,Already qualified,False,19.0,15.0,48.208955223880594,51.492537313432834,94.02985074626866,60.9776119402985
+club:336,Sporting CP,41.0,6.0,9.0,9.0,13.0,13.0,24.0,True,True,True,Already qualified,False,16.0,16.0,68.50746268656717,68.95522388059702,37.3134328358209,60.88805970149254
+club:1003,Leicester City,27.0,5.0,6.0,6.0,3.0,3.0,5.0,False,True,True,Academy only,True,,17.0,62.38805970149254,46.71641791044775,79.1044776119403,60.29850746268656
+club:255,Legia Warszawa,21.0,5.0,5.0,5.0,13.0,13.0,13.0,True,True,True,Already qualified,False,7.0,18.0,26.567164179104473,82.68656716417911,70.1492537313433,59.910447761194035
+club:14,Austria Wien,15.0,3.0,3.0,3.0,20.0,20.0,20.0,True,True,True,Already qualified,False,13.0,19.0,28.80597014925373,80.59701492537314,63.43283582089553,58.17910447761194
+club:379,West Ham United,29.0,4.0,4.0,4.0,0.0,0.0,6.0,False,True,True,Academy only,True,,20.0,58.35820895522388,47.462686567164184,74.6268656716418,58.06716417910448
+club:15,Bayer 04 Leverkusen,28.0,4.0,5.0,5.0,29.0,29.0,29.0,True,True,True,Already qualified,False,14.0,21.0,77.91044776119402,47.01492537313433,46.26865671641791,57.64179104477611
+club:60,SC Freiburg,25.0,6.0,7.0,7.0,26.0,26.0,26.0,True,True,True,Already qualified,False,11.0,22.0,43.13432835820895,79.1044776119403,43.28358208955223,57.55970149253731
+club:148,Tottenham Hotspur,33.0,6.0,8.0,8.0,6.0,6.0,10.0,True,True,True,Already qualified,False,8.0,23.0,87.31343283582089,22.388059701492537,68.65671641791045,56.679104477611936
+club:281,Manchester City,33.0,3.0,7.0,7.0,19.0,19.0,25.0,True,True,True,Already qualified,False,33.0,24.0,55.5223880597015,54.626865671641795,59.70149253731343,56.208955223880594
+club:65,SpVgg Greuther Fürth,16.0,6.0,7.0,7.0,20.0,20.0,20.0,True,True,True,Already qualified,False,10.0,25.0,17.91044776119403,84.47761194029852,63.43283582089553,55.917910447761194
+club:2410,CSKA Moskva,15.0,2.0,3.0,3.0,8.0,8.0,15.0,False,True,True,Loans only,False,,26.0,29.402985074626866,57.31343283582089,89.55223880597015,55.6044776119403
+club:16,Borussia Dortmund,23.0,5.0,6.0,6.0,34.0,34.0,34.0,True,True,True,Already qualified,False,20.0,27.0,69.55223880597015,59.40298507462686,26.865671641791046,54.82089552238806
+club:583,Paris Saint Germain,27.0,3.0,3.0,3.0,17.0,17.0,17.0,True,True,True,Already qualified,False,17.0,28.0,89.70149253731343,7.761194029850746,76.11940298507463,53.52985074626865
+club:1041,Olympique Lyonnais,17.0,2.0,4.0,4.0,8.0,8.0,26.0,False,True,True,Loans only,False,,29.0,69.25373134328358,20.0,85.07462686567165,53.507462686567166
+club:985,Manchester United,25.0,4.0,4.0,4.0,32.0,32.0,36.0,True,True,True,Already qualified,False,15.0,30.0,78.0597014925373,8.35820895522388,91.04477611940298,53.42537313432835
+club:452,Young Boys,20.0,3.0,3.0,3.0,21.0,21.0,23.0,True,True,True,Already qualified,False,21.0,31.0,40.149253731343286,51.940298507462686,67.16417910447761,51.61940298507463
+club:232,Spartak Moskva,29.0,2.0,4.0,4.0,15.0,15.0,22.0,False,True,True,Loans only,False,,32.0,33.28358208955224,51.343283582089555,77.61194029850746,51.58955223880598
+club:410,Udinese,51.0,3.0,12.0,14.0,0.0,31.0,31.0,False,True,True,Academy only,False,,33.0,58.208955223880594,58.80597014925373,29.850746268656714,51.35820895522388
+club:31,Liverpool,37.0,3.0,4.0,5.0,17.0,17.0,26.0,True,True,True,Already qualified,False,23.0,34.0,72.38805970149254,3.2835820895522385,95.52238805970148,50.52985074626865
+club:506,Juventus,56.0,10.0,17.0,18.0,29.0,72.0,72.0,True,True,True,Already qualified,False,36.0,35.0,66.56716417910447,64.17910447761193,5.970149253731343,50.46268656716417
+club:6574,Sassuolo,27.0,5.0,6.0,6.0,0.0,59.0,59.0,False,True,True,Academy only,False,,36.0,67.46268656716418,48.50746268656716,20.8955223880597,48.23880597014926
+club:2921,Pescara,22.0,7.0,7.0,7.0,0.0,53.0,53.0,False,True,True,Academy only,False,,37.0,28.805970149253728,71.94029850746269,31.343283582089555,46.69402985074627
+club:72,1860 München,15.0,4.0,4.0,4.0,40.0,40.0,40.0,True,True,True,Already qualified,False,30.0,38.0,15.970149253731343,77.01492537313433,40.298507462686565,46.47014925373134
+club:3,FC Köln,27.0,2.0,3.0,4.0,28.0,28.0,29.0,False,True,True,Loans only,False,,39.0,65.07462686567163,43.88059701492537,23.88059701492537,46.298507462686565
+club:39,FSV Mainz 05,33.0,7.0,8.0,8.0,46.0,46.0,46.0,True,True,True,Already qualified,False,25.0,40.0,68.50746268656717,52.83582089552239,4.477611940298507,46.23134328358209
+club:720,Porto,37.0,3.0,3.0,3.0,0.0,24.0,25.0,False,True,True,Academy only,False,,41.0,73.13432835820896,27.46268656716418,35.82089552238806,45.537313432835816
+club:4,Nürnberg,25.0,3.0,3.0,3.0,37.0,37.0,38.0,True,True,True,Already qualified,False,22.0,42.0,21.940298507462686,65.07462686567163,44.776119402985074,44.90298507462686
+club:631,Chelsea,43.0,4.0,5.0,5.0,29.0,29.0,40.0,True,True,True,Already qualified,False,27.0,43.0,67.16417910447761,22.98507462686567,47.76119402985074,44.64179104477611
+club:430,Fiorentina,44.0,11.0,12.0,12.0,0.0,60.0,60.0,False,True,True,Academy only,False,,44.0,38.2089552238806,73.43283582089552,7.462686567164178,44.61194029850746
+club:79,VfB Stuttgart,24.0,8.0,9.0,9.0,54.0,54.0,55.0,True,True,True,Already qualified,False,32.0,45.0,42.23880597014926,66.56716417910448,10.44776119402985,44.0223880597015
+club:167,FC Augsburg,27.0,4.0,5.0,5.0,21.0,21.0,21.0,True,True,True,Already qualified,False,31.0,46.0,34.02985074626866,61.94029850746269,28.35820895522388,43.77611940298508
+club:41,Hamburger SV,32.0,4.0,5.0,5.0,24.0,24.0,25.0,True,True,True,Already qualified,False,37.0,47.0,60.44776119402986,45.97014925373135,16.417910447761194,43.649253731343286
+club:86,Werder Bremen,27.0,4.0,6.0,6.0,35.0,35.0,35.0,True,True,True,Already qualified,False,29.0,48.0,32.537313432835816,53.88059701492537,41.7910447761194,43.38805970149254
+club:38,Fortuna Düsseldorf,23.0,3.0,4.0,4.0,13.0,13.0,13.0,True,True,True,Already qualified,False,26.0,49.0,27.61194029850746,33.43283582089552,80.59701492537313,43.186567164179095
+club:252,Genoa,56.0,12.0,26.0,28.0,0.0,8.0,28.0,False,True,True,Academy only,False,,50.0,61.791044776119406,51.64179104477611,2.9850746268656714,43.02985074626866
+club:1390,Cagliari,29.0,2.0,4.0,4.0,0.0,17.0,17.0,False,True,True,Both required,False,,51.0,20.298507462686565,51.343283582089555,61.19402985074627,42.940298507462686
+club:26,Basel,28.0,5.0,7.0,7.0,29.0,29.0,30.0,True,True,True,Already qualified,False,24.0,52.0,40.14925373134328,34.47761194029851,56.71641791044776,42.02238805970149
+club:42,Hannover 96,25.0,4.0,6.0,6.0,26.0,26.0,26.0,True,True,True,Already qualified,False,28.0,53.0,41.492537313432834,45.373134328358205,34.32835820895522,41.25373134328358
+club:82,VfL Wolfsburg,41.0,9.0,11.0,11.0,35.0,35.0,35.0,True,True,True,Already qualified,False,34.0,54.0,70.29850746268657,26.11940298507463,19.402985074626866,39.90298507462686
+club:18,Borussia Mönchengladbach,18.0,3.0,4.0,4.0,25.0,25.0,25.0,True,True,True,Already qualified,False,35.0,55.0,71.64179104477613,15.82089552238806,32.83582089552239,39.61194029850746
+club:458,Palermo,54.0,7.0,12.0,13.0,0.0,50.0,50.0,False,True,True,Academy only,False,,56.0,35.67164179104478,51.04477611940298,22.388059701492537,38.5
+club:1038,Sampdoria,38.0,9.0,12.0,12.0,0.0,35.0,35.0,False,True,True,Academy only,False,,57.0,40.895522388059696,50.74626865671642,14.925373134328357,38.343283582089555
+club:533,TSG Hoffenheim,44.0,5.0,8.0,8.0,50.0,50.0,51.0,True,True,True,Already qualified,False,38.0,58.0,49.55223880597015,37.01492537313433,17.91044776119403,36.626865671641795
+club:1025,Bologna,45.0,7.0,8.0,8.0,0.0,28.0,28.0,False,True,True,Academy only,False,,59.0,56.26865671641791,15.82089552238806,38.80597014925373,35.723880597014926
+club:862,Chievo,34.0,5.0,5.0,5.0,0.0,63.0,63.0,False,True,True,Academy only,False,,60.0,20.149253731343283,70.44776119402985,1.4925373134328357,35.604477611940304
+club:24,Eintracht Frankfurt,25.0,4.0,5.0,5.0,19.0,19.0,19.0,True,True,True,Already qualified,False,41.0,61.0,30.895522388059703,24.17910447761194,49.25373134328358,32.79850746268657
+club:5,Milan,42.0,9.0,11.0,12.0,24.0,106.0,106.0,True,True,True,Already qualified,False,39.0,62.0,58.507462686567166,21.492537313432834,11.940298507462686,32.059701492537314
+club:141,Galatasaray,36.0,3.0,4.0,5.0,7.0,7.0,7.0,True,True,True,Already qualified,False,40.0,63.0,45.5223880597015,5.671641791044776,53.73134328358209,31.634328358208958
+club:289,Sunderland,31.0,3.0,8.0,8.0,0.0,0.0,7.0,False,True,True,Academy only,True,,64.0,34.179104477611936,14.62686567164179,53.73134328358209,31.246268656716417
+club:6195,Napoli,45.0,6.0,7.0,7.0,12.0,45.0,45.0,True,True,True,Already qualified,False,42.0,65.0,57.462686567164184,6.26865671641791,13.432835820895523,25.97761194029851
+club:984,West Bromwich Albion,21.0,3.0,4.0,4.0,0.0,0.0,7.0,False,True,True,Academy only,True,,66.0,24.179104477611943,5.3731343283582085,53.73134328358209,24.044776119402986
+club:416,Torino,39.0,5.0,9.0,9.0,0.0,66.0,66.0,False,True,True,Academy only,False,,67.0,48.059701492537314,6.865671641791044,8.955223880597014,21.80597014925373
+club:1268,ADO Den Haag,4.0,0.0,0.0,0.0,18.0,18.0,18.0,False,False,False,Insufficient evidence,False,,,,,,
+club:989,AFC Bournemouth,18.0,2.0,3.0,3.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1245,AS Eupen,2.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1090,AZ Alkmaar,23.0,2.0,2.0,2.0,23.0,23.0,23.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1053,AaB,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:370,Aberdeen,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:6,Adanaspor,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:610,Ajax,17.0,2.0,2.0,2.0,63.0,63.0,65.0,False,False,False,Insufficient evidence,False,,,,,,
+club:11282,Alanyaspor,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:11596,Alcorcón,1.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:4128,Amkar Perm,14.0,2.0,2.0,2.0,0.0,0.0,3.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1420,Angers SCO,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2944,Ankaraspor,5.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:589,Antalyaspor,9.0,2.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:8024,Arouca,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:11,Arsenal,25.0,0.0,0.0,0.0,16.0,16.0,24.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3729,Arsenal Tula,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:800,Atalanta,30.0,4.0,5.0,5.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:621,Athletic Club,10.0,0.0,0.0,0.0,12.0,12.0,12.0,False,False,False,Insufficient evidence,False,,,,,,
+club:595,Bastia,2.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:114,Beşiktaş,32.0,3.0,3.0,3.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2503,Boavista,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:40,Bordeaux,13.0,2.0,2.0,2.0,8.0,8.0,11.0,False,False,False,Insufficient evidence,False,,,,,,
+club:206,Brøndby,13.0,0.0,0.0,1.0,2.0,2.0,2.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1132,Burnley,25.0,2.0,2.0,2.0,1.0,1.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:20,Bursaspor,23.0,8.0,9.0,9.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3349,CD Feirense,1.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2296,CD Numancia,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:13225,CF Reus Deportiu,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1162,Caen,10.0,1.0,1.0,1.0,0.0,0.0,10.0,False,False,False,Insufficient evidence,False,,,,,,
+club:940,Celta de Vigo,13.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:371,Celtic,26.0,0.0,2.0,2.0,7.0,7.0,7.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3325,Chaves,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2282,Club Brugge,35.0,2.0,4.0,4.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:4083,Crotone,5.0,3.0,3.0,3.0,0.0,16.0,16.0,False,False,False,Insufficient evidence,False,,,,,,
+club:873,Crystal Palace,30.0,1.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2687,Cádiz,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:993,Córdoba CF,2.0,1.0,1.0,1.0,0.0,0.0,2.0,False,False,False,Insufficient evidence,False,,,,,,
+club:10,DSC Arminia Bielefeld,3.0,0.0,0.0,0.0,12.0,12.0,12.0,False,False,False,Insufficient evidence,False,,,,,,
+club:105,Darmstadt 98,3.0,0.0,0.0,0.0,3.0,3.0,3.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1108,Deportivo Alavés,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:897,Deportivo de La Coruña,4.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2969,Dijon,7.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:6066,Dundalk,1.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:511,Dundee,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:129,Dynamo Dresden,4.0,1.0,1.0,1.0,13.0,13.0,13.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1531,Elche,6.0,2.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:749,Empoli,5.0,0.0,0.0,0.0,0.0,40.0,40.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1465,Estoril,2.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:29,Everton,19.0,1.0,1.0,1.0,0.0,0.0,24.0,False,False,False,Insufficient evidence,False,,,,,,
+club:798,Excelsior,0.0,0.0,0.0,0.0,2.0,2.0,2.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2700,FC Anzhi Makhachkala,34.0,12.0,13.0,13.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:131,FC Barcelona,19.0,0.0,1.0,1.0,21.0,21.0,21.0,False,False,False,Insufficient evidence,False,,,,,,
+club:27,FC Bayern München,21.0,2.0,2.0,2.0,37.0,37.0,37.0,False,False,False,Insufficient evidence,False,,,,,,
+club:202,FC Groningen,24.0,2.0,2.0,2.0,27.0,27.0,27.0,False,False,False,Insufficient evidence,False,,,,,,
+club:16704,FC Krasnodar,30.0,2.0,2.0,2.0,0.0,0.0,8.0,False,False,False,Insufficient evidence,False,,,,,,
+club:14589,FC Orenburg,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1083,FC Rostov,8.0,2.0,2.0,2.0,0.0,0.0,3.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3691,FC Tom Tomsk,6.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:317,FC Twente,20.0,5.0,5.0,5.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:28095,FC Ufa,3.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:89,FC Union Berlin,8.0,2.0,2.0,2.0,11.0,11.0,11.0,False,False,False,Insufficient evidence,False,,,,,,
+club:11127,FC Ural Yekaterinburg,9.0,0.0,0.0,0.0,0.0,0.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:36,Fenerbahçe,27.0,3.0,3.0,3.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:234,Feyenoord,11.0,1.0,1.0,1.0,41.0,41.0,41.0,False,False,False,Insufficient evidence,False,,,,,,
+club:524,Gaziantepspor,16.0,5.0,5.0,5.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:157,Gent,31.0,5.0,5.0,6.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:820,Gençlerbirliği,23.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3709,Getafe,9.0,4.0,4.0,4.0,0.0,0.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:5648,Gimnàstic de Tarragona,1.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:12321,Girona,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1435,Go Ahead Eagles,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:16795,Granada,22.0,1.0,7.0,7.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:855,Guingamp,6.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2999,Hamilton Academical,1.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:43,Hearts,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2036,Heidenheim,6.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1304,Heracles Almelo,4.0,0.0,0.0,0.0,0.0,0.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:44,Hertha BSC,18.0,0.0,0.0,0.0,26.0,26.0,26.0,False,False,False,Insufficient evidence,False,,,,,,
+club:5358,Huesca,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3008,Hull City,31.0,4.0,5.0,5.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:4795,Ingolstadt,11.0,1.0,1.0,1.0,2.0,2.0,6.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2451,Inverness Caledonian Thistle,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2861,KV Oostende,3.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1506,Kardemir Karabükspor,20.0,2.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:10484,Kasımpaşa,18.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3205,Kayserispor,21.0,4.0,4.0,4.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2553,Kilmarnock,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2293,Konyaspor,10.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:601,Kortrijk,3.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2696,Krylya Sovetov Samara,14.0,1.0,1.0,1.0,0.0,0.0,2.0,False,False,False,Insufficient evidence,False,,,,,,
+club:472,Las Palmas,3.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:398,Lazio,24.0,2.0,2.0,2.0,0.0,0.0,29.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1244,Leganés,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3368,Levante,11.0,3.0,3.0,5.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1082,Lille,24.0,2.0,6.0,6.0,0.0,0.0,2.0,False,False,False,Insufficient evidence,False,,,,,,
+club:932,Lokomotiv Moskva,18.0,1.0,1.0,1.0,0.0,0.0,12.0,False,False,False,Insufficient evidence,False,,,,,,
+club:11000,Lugo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:369,Lyngby,0.0,0.0,0.0,0.0,8.0,8.0,8.0,False,False,False,Insufficient evidence,False,,,,,,
+club:237,Mallorca,5.0,1.0,1.0,1.0,0.0,0.0,3.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1301,Marítimo,3.0,2.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:354,Mechelen,9.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:347,Metz,4.0,2.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:641,Middlesbrough,21.0,3.0,4.0,4.0,0.0,0.0,3.0,False,False,False,Insufficient evidence,False,,,,,,
+club:865,Midtjylland,8.0,1.0,1.0,1.0,8.0,8.0,8.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1028,Millwall,12.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:969,Montpellier,15.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:979,Moreirense,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:987,Motherwell,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1084,Málaga,27.0,5.0,6.0,6.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:467,NEC,6.0,1.0,2.0,2.0,15.0,15.0,16.0,False,False,False,Insufficient evidence,False,,,,,,
+club:982,Nacional,6.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1159,Nancy,8.0,1.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:995,Nantes,8.0,1.0,1.0,1.0,0.0,0.0,3.0,False,False,False,Insufficient evidence,False,,,,,,
+club:417,Nice,14.0,1.0,1.0,1.0,0.0,0.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2778,Nordsjælland,6.0,2.0,2.0,2.0,30.0,30.0,30.0,False,False,False,Insufficient evidence,False,,,,,,
+club:173,OB,4.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:331,Osasuna,7.0,2.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1091,PAOK,20.0,1.0,2.0,3.0,10.0,10.0,10.0,False,False,True,Unverified loans only,False,,,,,,
+club:1269,PEC Zwolle,5.0,4.0,4.0,4.0,6.0,6.0,7.0,False,False,False,Insufficient evidence,False,,,,,,
+club:383,PSV,24.0,1.0,1.0,1.0,37.0,37.0,37.0,False,False,False,Insufficient evidence,False,,,,,,
+club:265,Panathinaikos,11.0,1.0,1.0,1.0,20.0,20.0,20.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2760,Partick Thistle FC,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2995,Paços de Ferreira,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:23826,RB Leipzig,26.0,1.0,1.0,1.0,17.0,17.0,17.0,False,False,False,Insufficient evidence,False,,,,,,
+club:5724,Randers,2.0,0.0,0.0,0.0,1.0,1.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:124,Rangers,9.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:367,Rayo Vallecano,2.0,0.0,0.0,0.0,0.0,0.0,2.0,False,False,False,Insufficient evidence,False,,,,,,
+club:150,Real Betis,19.0,3.0,3.0,3.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:418,Real Madrid,27.0,0.0,0.0,0.0,25.0,25.0,25.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2497,Real Oviedo,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:681,Real Sociedad,9.0,2.0,3.0,3.0,16.0,16.0,20.0,False,False,False,Insufficient evidence,False,,,,,,
+club:366,Real Valladolid,4.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:142,Real Zaragoza,7.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:273,Rennes,33.0,6.0,6.0,6.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2425,Rio Ave,4.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:126,Rizespor,16.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:192,Roda JC Kerkrade,3.0,0.0,0.0,0.0,1.0,1.0,5.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2759,Ross County,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:29228,Royal Excel Mouscron,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2698,Rubin Kazan,26.0,1.0,2.0,2.0,0.0,0.0,2.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1533,SD Eibar,4.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:618,Saint-Étienne,21.0,4.0,5.0,5.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:409,Salzburg,29.0,1.0,1.0,1.0,28.0,28.0,28.0,False,False,False,Insufficient evidence,False,,,,,,
+club:254,Sandhausen,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:33,Schalke 04,24.0,2.0,2.0,3.0,43.0,43.0,43.0,False,False,True,Unverified loans only,False,,,,,,
+club:368,Sevilla,39.0,9.0,11.0,11.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:660,Shakhtar Donetsk,22.0,0.0,0.0,0.0,6.0,6.0,6.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1177,Silkeborg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:475,Sint-Truiden,1.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:180,Southampton,31.0,5.0,5.0,5.0,1.0,1.0,3.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2793,Southend United,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:468,Sparta Rotterdam,1.0,1.0,1.0,1.0,13.0,13.0,13.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1075,Sporting Braga,25.0,1.0,1.0,1.0,0.0,0.0,4.0,False,False,False,Insufficient evidence,False,,,,,,
+club:172,Sporting Charleroi,3.0,0.0,0.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2448,Sporting Gijón,4.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:498,Sporting Lokeren,11.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2578,St. Johnstone,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:35,St. Pauli,8.0,1.0,2.0,2.0,12.0,12.0,12.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3057,Standard Liège,31.0,4.0,7.0,7.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:512,Stoke City,22.0,0.0,1.0,1.0,1.0,1.0,3.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2288,Swansea City,32.0,3.0,3.0,4.0,1.0,1.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:352,Swindon Town,12.0,1.0,1.0,1.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:5817,SønderjyskE,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:648,Tenerife,1.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3725,Terek Grozny,20.0,1.0,2.0,3.0,0.0,0.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:7179,Tondela,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:415,Toulouse,19.0,3.0,3.0,3.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:449,Trabzonspor,45.0,5.0,7.0,7.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:34148,UCAM Murcia CF,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1049,Valencia,35.0,5.0,10.0,10.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1063,Viborg,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1050,Villarreal,21.0,8.0,9.0,9.0,0.0,0.0,4.0,False,False,False,Insufficient evidence,False,,,,,,
+club:499,Vitesse,9.0,1.0,1.0,1.0,27.0,27.0,30.0,False,False,False,Insufficient evidence,False,,,,,,
+club:2420,Vitória SC,7.0,2.0,2.0,2.0,0.0,0.0,1.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1085,Vitória de Setúbal,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:28643,Waasland-Beveren,1.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1010,Watford,13.0,1.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:968,Westerlo,2.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:403,Willem II,1.0,0.0,0.0,0.0,2.0,2.0,2.0,False,False,False,Insufficient evidence,False,,,,,,
+club:1557,Würzburger Kickers,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:964,Zenit St. Petersburg,16.0,1.0,1.0,1.0,8.0,8.0,14.0,False,False,False,Insufficient evidence,False,,,,,,
+club:3508,Zulte-Waregem,8.0,2.0,2.0,2.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,
+club:6890,İstanbul Başakşehir,17.0,3.0,4.0,5.0,0.0,0.0,0.0,False,False,False,Insufficient evidence,False,,,,,,

@@ -1,0 +1,1 @@
+https://data-api.ecb.europa.eu/service/data/EXR/D.GBP.EUR.SP00.A?startPeriod=2009-12-15&endPeriod=2017-08-27&format=csvdata

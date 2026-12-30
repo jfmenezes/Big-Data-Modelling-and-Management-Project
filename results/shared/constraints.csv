@@ -1,0 +1,10 @@
+name,type,labelsOrTypes,properties
+bdmm_clean_club_key,NODE_PROPERTY_UNIQUENESS,['ClubClean'],['club_key']
+bdmm_clean_country_name,NODE_PROPERTY_UNIQUENESS,['CountryClean'],['name']
+bdmm_clean_player_key,NODE_PROPERTY_UNIQUENESS,['PlayerClean'],['player_key']
+bdmm_clean_transfer_id,NODE_PROPERTY_UNIQUENESS,['TransferClean'],['transfer_id']
+bdmm_market_valuation_id,NODE_PROPERTY_UNIQUENESS,['MarketValuation'],['valuation_id']
+club_id_unique,NODE_PROPERTY_UNIQUENESS,['Club'],['id']
+country_name_unique,NODE_PROPERTY_UNIQUENESS,['Country'],['name']
+player_id_unique,NODE_PROPERTY_UNIQUENESS,['Player'],['id']
+transfer_id_unique,NODE_PROPERTY_UNIQUENESS,['Transfer'],['id']

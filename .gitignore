@@ -1,0 +1,60 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*password*.txt
+*credentials*
+*.pem
+*.key
+*.p12
+secrets/
+local_settings.py
+
+# Restricted inputs and generated datasets
+/data/*
+!/data/README.md
+!/data/ecb-url.txt
+BDMM_Reorganized/
+External Data/
+external_data/
+external_salimmt/
+external_sptd/
+*.zip
+*.tar
+*.tar.gz
+*.agz
+*.parquet
+*.pkl
+*.csv
+!/results/shared/*.csv
+!/results/task_b/B04/*.csv
+!/results/task_b/B05/*.csv
+/results/generated/
+B*_evidence/
+**/Loan_cycles.csv
+**/Academy_pathways.csv
+**/Additional_pathways.csv
+**/Appearance_evidence.csv
+
+# Neo4j runtime
+Football_Neo4j/
+NEO4J_HOME/
+neo4j-community-*/
+*.dump
+*.backup
+*.db
+*.log
+*.pid
+neo4j.conf
+
+# Python, notebooks and editors
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+~$*
